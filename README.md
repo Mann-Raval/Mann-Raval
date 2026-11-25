@@ -1,6 +1,6 @@
 <!-- Generated from profile.json by scripts/build_profile.py. Edit the config, then rebuild. -->
 <p align="center">
-  <img src="assets/header.svg?v=69df56a34952" width="100%" alt="Mann Raval: animated ASCII portrait, developer profile, and public GitHub statistics" />
+  <img src="assets/header.svg?v=7d714fa2c432" width="100%" alt="Mann Raval: animated ASCII portrait, developer profile, and public GitHub statistics" />
 </p>
 
 <p align="center"><a href="https://www.kaggle.com/mann14">Kaggle</a> &nbsp; / &nbsp; <a href="https://github.com/Mann-Raval">GitHub</a> &nbsp; / &nbsp; <a href="https://github.com/Mann-Raval?tab=repositories">Explore my work ↗</a></p>
@@ -50,7 +50,7 @@ I build machine learning projects and web applications. My work spans document Q
 
 ## 📊 GitHub statistics
 
-<a href="https://github.com/Mann-Raval"><img src="assets/dashboard.svg?v=12fbc03e61ea" width="100%" alt="Mann Raval's GitHub statistics, languages by code size, contribution streaks, monthly activity, languages by repository, and contribution days" /></a>
+<a href="https://github.com/Mann-Raval"><img src="assets/dashboard.svg?v=505dc8969816" width="100%" alt="Mann Raval's GitHub statistics, languages by code size, contribution streaks, monthly activity, languages by repository, and contribution days" /></a>
 
 <p align="center"><a href="https://github.com/Mann-Raval?tab=repositories">Explore my projects →</a></p>
 
