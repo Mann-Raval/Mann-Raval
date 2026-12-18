@@ -1,7 +1,7 @@
 {
   "username": "Mann-Raval",
-  "updated": "2026-12-17",
-  "repos": 9,
+  "updated": "2026-12-18",
+  "repos": 10,
   "followers": 2,
   "stars": 0,
   "joined": "2025-10-11",
@@ -9,18 +9,19 @@
     "Jupyter Notebook": 1916131,
     "Python": 278100,
     "TypeScript": 335734,
-    "JavaScript": 7284,
+    "JavaScript": 17824,
     "CSS": 4466,
     "HTML": 1051
   },
   "languages": {
     "Jupyter Notebook": 4,
     "Python": 4,
-    "TypeScript": 1
+    "TypeScript": 1,
+    "JavaScript": 1
   },
   "contributions": {
-    "total": 113,
-    "current": 0,
+    "total": 126,
+    "current": 2,
     "days": [
       {
         "date": "2025-12-14",
@@ -1496,14 +1497,24 @@
       },
       {
         "date": "2026-12-17",
-        "count": 0
+        "count": 7
+      },
+      {
+        "date": "2026-12-18",
+        "count": 6
       }
     ],
     "longest": 7,
     "start": "2025-12-14",
-    "end": "2026-12-17"
+    "end": "2026-12-18"
   },
   "recent": [
+    {
+      "name": "spotify-backend",
+      "description": "",
+      "language": "JavaScript",
+      "pushed": "2026-12-17"
+    },
     {
       "name": "pulse-studio",
       "description": "",
@@ -1521,12 +1532,6 @@
       "description": "",
       "language": "Python",
       "pushed": "2026-10-11"
-    },
-    {
-      "name": "Car-Price-Prediction-System",
-      "description": "",
-      "language": "Jupyter Notebook",
-      "pushed": "2026-08-18"
     }
   ]
 }
