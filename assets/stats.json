@@ -1,6 +1,6 @@
 {
   "username": "Mann-Raval",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "repos": 11,
   "followers": 2,
   "stars": 0,
@@ -8,10 +8,11 @@
   "language_bytes": {
     "Jupyter Notebook": 1916131,
     "Python": 278100,
-    "JavaScript": 177472,
+    "JavaScript": 244070,
     "TypeScript": 349303,
-    "CSS": 12830,
-    "HTML": 2069
+    "CSS": 12633,
+    "HTML": 2580,
+    "Dockerfile": 957
   },
   "languages": {
     "Jupyter Notebook": 4,
@@ -20,8 +21,8 @@
     "TypeScript": 1
   },
   "contributions": {
-    "total": 146,
-    "current": 7,
+    "total": 148,
+    "current": 1,
     "days": [
       {
         "date": "2025-12-21",
@@ -1498,18 +1499,22 @@
       {
         "date": "2026-12-24",
         "count": 0
+      },
+      {
+        "date": "2026-12-25",
+        "count": 2
       }
     ],
     "longest": 7,
     "start": "2025-12-21",
-    "end": "2026-12-24"
+    "end": "2026-12-25"
   },
   "recent": [
     {
       "name": "interview-prep-ai",
       "description": "",
       "language": "JavaScript",
-      "pushed": "2026-12-23"
+      "pushed": "2026-12-25"
     },
     {
       "name": "spotify-backend",
