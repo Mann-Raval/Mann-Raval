@@ -1,28 +1,29 @@
 {
   "username": "Mann-Raval",
-  "updated": "2026-12-27",
-  "repos": 11,
+  "updated": "2026-12-28",
+  "repos": 12,
   "followers": 2,
   "stars": 0,
   "joined": "2025-10-11",
   "language_bytes": {
     "Jupyter Notebook": 1916131,
     "Python": 278100,
-    "JavaScript": 244070,
-    "TypeScript": 349303,
-    "CSS": 12633,
-    "HTML": 2580,
-    "Dockerfile": 957
+    "JavaScript": 294178,
+    "CSS": 49815,
+    "Shell": 3430,
+    "HTML": 3047,
+    "Dockerfile": 957,
+    "TypeScript": 779946
   },
   "languages": {
     "Jupyter Notebook": 4,
     "Python": 4,
     "JavaScript": 2,
-    "TypeScript": 1
+    "TypeScript": 2
   },
   "contributions": {
-    "total": 147,
-    "current": 2,
+    "total": 219,
+    "current": 12,
     "days": [
       {
         "date": "2025-12-28",
@@ -1462,39 +1463,49 @@
       },
       {
         "date": "2026-12-22",
-        "count": 5
+        "count": 9
       },
       {
         "date": "2026-12-23",
-        "count": 1
+        "count": 18
       },
       {
         "date": "2026-12-24",
-        "count": 0
+        "count": 14
       },
       {
         "date": "2026-12-25",
-        "count": 2
+        "count": 9
       },
       {
         "date": "2026-12-26",
-        "count": 1
+        "count": 17
       },
       {
         "date": "2026-12-27",
-        "count": 0
+        "count": 13
+      },
+      {
+        "date": "2026-12-28",
+        "count": 1
       }
     ],
-    "longest": 7,
+    "longest": 12,
     "start": "2025-12-28",
-    "end": "2026-12-27"
+    "end": "2026-12-28"
   },
   "recent": [
     {
       "name": "interview-prep-ai",
       "description": "",
       "language": "JavaScript",
-      "pushed": "2026-12-26"
+      "pushed": "2026-12-28"
+    },
+    {
+      "name": "twiggy-genie",
+      "description": "",
+      "language": "TypeScript",
+      "pushed": "2026-12-27"
     },
     {
       "name": "spotify-backend",
@@ -1507,12 +1518,6 @@
       "description": "",
       "language": "TypeScript",
       "pushed": "2026-10-15"
-    },
-    {
-      "name": "Amazon-ML-Challenge-2026",
-      "description": "",
-      "language": "Python",
-      "pushed": "2026-10-14"
     }
   ]
 }
