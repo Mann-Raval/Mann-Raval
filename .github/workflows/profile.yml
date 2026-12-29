@@ -12,6 +12,7 @@ on:
       - scripts/contributions.py
       - scripts/stats_dashboard.py
       - tests/**
+      - assets/mann-raval-pixel-avatar.png
       - assets/portrait.txt
       - assets/portrait-tones.json
       - .github/workflows/profile.yml

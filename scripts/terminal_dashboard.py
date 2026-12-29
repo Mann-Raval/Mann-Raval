@@ -1,4 +1,5 @@
 """Code-native SVG terminal animation; the portrait is a grid of text glyphs."""
+import base64
 import html
 import json
 from itertools import groupby
@@ -44,7 +45,13 @@ def render(config, stats, assets):
 
     name = html.escape(config['name'])
     handle = html.escape(config['username'])
-    lines = (assets / 'portrait.txt').read_text().splitlines() if config.get('photo') else []
+    photo = config.get('photo')
+    if photo and photo.lower().endswith('.png'):
+        avatar = base64.b64encode((assets.parent / photo).read_bytes()).decode('ascii')
+        use_png = True
+    else:
+        use_png = False
+    lines = (assets / 'portrait.txt').read_text().splitlines() if photo and not use_png else []
     parts = ['''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 328" width="960" height="328" role="img">
     <defs>
       <radialGradient id="sky" cx="79%" cy="48%" r="76%">
@@ -79,6 +86,8 @@ def render(config, stats, assets):
     '<path d="M51 244H519" stroke="#796273"/>',
     f'<text x="51" y="282" fill="#e0d4c6" font-size="17">{html.escape(config["focus"])}</text>',
     '<g clip-path="url(#disc)"><g transform="translate(572 -143) scale(1.08)">']
+    if use_png:
+        parts.append(f'<g clip-path="url(#portrait)"><rect x="30" y="154" width="288" height="272" fill="#e7d7c1"/><image x="32" y="130" width="280" height="350" href="data:image/png;base64,{avatar}"/></g>')
     tone_path = assets / 'portrait-tones.json'
     tones = json.loads(tone_path.read_text()) if tone_path.exists() else []
     cell_width = 286 / max((len(line) for line in lines), default=144)

@@ -7,7 +7,7 @@
 3. Visit **https://github.com/Mann-Raval**. GitHub displays the root README automatically.
 4. In the repository's **Actions** tab, enable workflows if prompted. Select **Refresh profile → Run workflow**. It also runs daily and when its source files change on `main`. The first successful run replaces the snake setup panels with animated light and dark contribution graphs for your account.
 
-The active photo is `assets/mann_sunglasses.jpeg`, copied unchanged from the supplied portrait. Publishing the assets makes the included photos public.
+The active photo is `assets/mann-raval-pixel-avatar.png`, copied unchanged from the supplied portrait. Publishing the assets makes the included photos public.
 
 GitHub's requirements: [Managing your profile README](https://docs.github.com/en/account-and-profile/how-tos/profile-customization/managing-your-profile-readme).
 
@@ -16,7 +16,7 @@ GitHub's requirements: [Managing your profile README](https://docs.github.com/en
 In the GitHub repository's Settings, enable **Template repository**. Others can select **Use this template** and name their new public repository after their own username.
 
 1. Edit `profile.json`: replace the username, name, headline, bio, links, `stack_groups`, and the Markdown introduction in `about`. Badge entries contain a label, Simple Icons logo slug, and hex color. Project links use the configured username as owner.
-2. Replace the photo specified in `profile.json` with your own portrait. Install Pillow with `python -m pip install Pillow`, then run `python scripts/prepare_portrait.py` to rebuild `assets/portrait.txt`. Adjust `portrait_crop` (left, top, right, bottom as fractions from 0 to 1) for another photo. To omit the portrait, set `photo` to an empty string and remove Mann's photos and `assets/portrait.txt` from your copy.
+2. Replace the configured PNG and rebuild the profile to embed your pixel avatar. For ASCII mode, specify a JPEG instead. Replace the photo specified in `profile.json` with your own portrait. Install Pillow with `python -m pip install Pillow`, then run `python scripts/prepare_portrait.py` to rebuild `assets/portrait.txt`. Adjust `portrait_crop` (left, top, right, bottom as fractions from 0 to 1) for another photo. To omit the portrait, set `photo` to an empty string and remove Mann's photos and `assets/portrait.txt` from your copy.
 3. Set `focus` to a short list of interests for the animated header.
 4. Run `python scripts/build_profile.py --fetch` with Python 3.12 or newer, or run the GitHub workflow. No packages need installing.
 5. Review `README.md` with your editor's Markdown preview and commit the generated files.
@@ -29,7 +29,7 @@ For offline edits, run `python scripts/build_profile.py`. It reuses the saved st
 
 - Edit `roles` in `profile.json` to change the header's rotating titles. Each title types in, pauses, and deletes over five seconds, with a cursor that follows the text. Reduced-motion viewers see the first title without animation. Rebuild with `python scripts/build_profile.py` after editing.
 
-- The header combines the ASCII portrait, name, rotating roles and focus. The activity dashboard below the toolkit is generated from the daily GitHub snapshot.
+- The header combines the pixel avatar, name, rotating roles and focus. The activity dashboard below the toolkit is generated from the daily GitHub snapshot.
 - `assets/portrait.txt` is a dense 144 × 112 character grid. `assets/portrait-tones.json` preserves brightness per character so the face retains its shadows and highlights. The sampler excludes the flat background using `portrait_background` (an RGB color; omit it for photos without a flat background). The original photo is unchanged. Daily builds use these checked-in files and do not require Pillow; Pillow is needed only when preparing a new portrait. Commit both files after preparing a new photo.
 - Colorful logo badges use Shields.io and require that external service. The categories reflect the technologies in Mann's projects; unrelated Web3 and cybersecurity tools from the reference were not added.
 - The contribution snake uses [Platane/snk](https://github.com/Platane/snk), runs daily, and writes both light and dark SVGs into `assets`. GitHub automatically selects the matching theme. It represents the contribution calendar, not just commit counts. The checked-in setup panels are explicitly placeholders until the first GitHub Actions run; no contribution history has been invented.
