@@ -105,54 +105,31 @@ def build(config, stats):
     for group in config["stack_groups"]:
         images = []
         for label, logo, color in group["items"]:
-            query = urlencode({"style": "for-the-badge", "logo": logo, "logoColor": "white", "label": "", "message": label, "color": color})
+            query = urlencode({"style": "for-the-badge", "logo": logo, "logoColor": {"000000": "FFFFFF", "20232A": "61DAFB", "150458": "B7AEFF", "2D3748": "87EADB"}.get(color, color), "label": "", "message": label, "color": "101E2E"})
             images.append(f'<img alt="{esc(label)}" src="https://img.shields.io/static/v1?{esc(query, quote=True)}" />')
         badges.append(f'<h3 align="center">{esc(group["name"])}</h3>\n<p align="center">' + '\n'.join(images) + '</p>')
     links = " &nbsp; / &nbsp; ".join(f'<a href="{esc(url, quote=True)}">{esc(label)}</a>' for label, url in config["links"].items())
     readme = f'''<!-- Generated from profile.json by scripts/build_profile.py. Edit the config, then rebuild. -->
 <p align="center">
-  <img src="assets/header.svg?v={header_version}" width="100%" alt="{esc(config['name'])}: animated ASCII portrait, developer profile, and public GitHub statistics" />
+  <img src="assets/header.svg?v={header_version}" width="100%" alt="{esc(config['name'])} — {esc(' / '.join(config['roles']))}" />
 </p>
 
-<p align="center">{links} &nbsp; / &nbsp; <a href="{base}?tab=repositories">Explore my work ↗</a></p>
+<p align="center"><strong>{links} &nbsp; / &nbsp; <a href="{base}?tab=repositories">Repositories ↗</a></strong></p>
 
----
+{config['about']}
 
-### Hey, I'm {esc(config['name'])} 👋
-
-{esc(config['about'])}
-
-**A few things you'll find here**
-
-- Experiments with data and machine learning.
-- Projects that connect models to usable interfaces.
-- Web applications built around practical workflows.
-
-<br clear="both" />
-
-## 🛠️ Tech stack
+## Toolkit
 
 {'\n'.join(badges)}
 
-## 🐍 Watch my contributions get eaten
+## GitHub activity
+
+<img src="assets/dashboard.svg?v={dashboard_version}" width="100%" alt="GitHub activity for {username} including streaks, contributions and languages" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/github-snake-dark.svg" />
-  <img alt="Animated snake eating {username}'s GitHub contribution graph" src="assets/github-snake.svg" width="100%" />
+  <img alt="Snake moving across {username}'s contribution calendar" src="assets/github-snake.svg" width="100%" />
 </picture>
-
-## 📊 GitHub statistics
-
-<a href="{base}"><img src="assets/dashboard.svg?v={dashboard_version}" width="100%" alt="{esc(config['name'])}'s GitHub statistics, languages by code size, contribution streaks, monthly activity, languages by repository, and contribution days" /></a>
-
-<p align="center"><a href="{base}?tab=repositories">Explore my projects →</a></p>
-
-## 🤝 Let's connect
-
-Explore my projects, follow along on GitHub, or find my data science work on Kaggle.
-
-{links}
-
 '''
     (ROOT / "README.md").write_text(readme, encoding="utf-8")
 

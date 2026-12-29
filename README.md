@@ -1,62 +1,40 @@
 <!-- Generated from profile.json by scripts/build_profile.py. Edit the config, then rebuild. -->
 <p align="center">
-  <img src="assets/header.svg?v=ddc92a5940c5" width="100%" alt="Mann Raval: animated ASCII portrait, developer profile, and public GitHub statistics" />
+  <img src="assets/header.svg?v=b612670e0c11" width="100%" alt="Mann Raval — AIML Developer / Full Stack Developer / Backend Enthusiast" />
 </p>
 
-<p align="center"><a href="https://www.kaggle.com/mann14">Kaggle</a> &nbsp; / &nbsp; <a href="https://github.com/Mann-Raval">GitHub</a> &nbsp; / &nbsp; <a href="https://github.com/Mann-Raval?tab=repositories">Explore my work ↗</a></p>
+<p align="center"><strong><a href="https://mann-raval-portfolio.vercel.app/">Portfolio</a> &nbsp; / &nbsp; <a href="https://www.linkedin.com/in/mannraval">LinkedIn</a> &nbsp; / &nbsp; <a href="https://www.kaggle.com/mann14">Kaggle</a> &nbsp; / &nbsp; <a href="https://github.com/Mann-Raval?tab=repositories">Repositories ↗</a></strong></p>
 
----
+I build tools that help people work with documents. [Plumbline](https://github.com/Mann-Raval/interview-prep-ai) turns a resume and a job description into an interview study plan. [DocLens](https://github.com/Mann-Raval/doclens-rag) answers questions across PDFs and shows the passages it used.
 
-### Hey, I'm Mann Raval 👋
+## Toolkit
 
-I build machine learning projects and web applications. My work spans document Q&amp;A with RAG, recommendation systems, image classification, and real-time tools for managing projects.
+<h3 align="center">Full stack</h3>
+<p align="center"><img alt="React" src="https://img.shields.io/static/v1?style=for-the-badge&amp;logo=react&amp;logoColor=61DAFB&amp;label=&amp;message=React&amp;color=101E2E" />
+<img alt="TypeScript" src="https://img.shields.io/static/v1?style=for-the-badge&amp;logo=typescript&amp;logoColor=007ACC&amp;label=&amp;message=TypeScript&amp;color=101E2E" />
+<img alt="Node.js" src="https://img.shields.io/static/v1?style=for-the-badge&amp;logo=nodedotjs&amp;logoColor=339933&amp;label=&amp;message=Node.js&amp;color=101E2E" />
+<img alt="Express.js" src="https://img.shields.io/static/v1?style=for-the-badge&amp;logo=express&amp;logoColor=FFFFFF&amp;label=&amp;message=Express.js&amp;color=101E2E" />
+<img alt="PostgreSQL" src="https://img.shields.io/static/v1?style=for-the-badge&amp;logo=postgresql&amp;logoColor=316192&amp;label=&amp;message=PostgreSQL&amp;color=101E2E" /></p>
+<h3 align="center">Machine learning &amp; data</h3>
+<p align="center"><img alt="Python" src="https://img.shields.io/static/v1?style=for-the-badge&amp;logo=python&amp;logoColor=3776AB&amp;label=&amp;message=Python&amp;color=101E2E" />
+<img alt="scikit-learn" src="https://img.shields.io/static/v1?style=for-the-badge&amp;logo=scikitlearn&amp;logoColor=F7931E&amp;label=&amp;message=scikit-learn&amp;color=101E2E" />
+<img alt="Pandas" src="https://img.shields.io/static/v1?style=for-the-badge&amp;logo=pandas&amp;logoColor=B7AEFF&amp;label=&amp;message=Pandas&amp;color=101E2E" />
+<img alt="NumPy" src="https://img.shields.io/static/v1?style=for-the-badge&amp;logo=numpy&amp;logoColor=4D77CF&amp;label=&amp;message=NumPy&amp;color=101E2E" />
+<img alt="Streamlit" src="https://img.shields.io/static/v1?style=for-the-badge&amp;logo=streamlit&amp;logoColor=FF4B4B&amp;label=&amp;message=Streamlit&amp;color=101E2E" />
+<img alt="Jupyter" src="https://img.shields.io/static/v1?style=for-the-badge&amp;logo=jupyter&amp;logoColor=F37626&amp;label=&amp;message=Jupyter&amp;color=101E2E" /></p>
+<h3 align="center">Tools &amp; infrastructure</h3>
+<p align="center"><img alt="Redis" src="https://img.shields.io/static/v1?style=for-the-badge&amp;logo=redis&amp;logoColor=FF4438&amp;label=&amp;message=Redis&amp;color=101E2E" />
+<img alt="MongoDB" src="https://img.shields.io/static/v1?style=for-the-badge&amp;logo=mongodb&amp;logoColor=47A248&amp;label=&amp;message=MongoDB&amp;color=101E2E" />
+<img alt="Docker" src="https://img.shields.io/static/v1?style=for-the-badge&amp;logo=docker&amp;logoColor=2496ED&amp;label=&amp;message=Docker&amp;color=101E2E" />
+<img alt="Prisma" src="https://img.shields.io/static/v1?style=for-the-badge&amp;logo=prisma&amp;logoColor=87EADB&amp;label=&amp;message=Prisma&amp;color=101E2E" />
+<img alt="Vercel" src="https://img.shields.io/static/v1?style=for-the-badge&amp;logo=vercel&amp;logoColor=FFFFFF&amp;label=&amp;message=Vercel&amp;color=101E2E" />
+<img alt="Railway" src="https://img.shields.io/static/v1?style=for-the-badge&amp;logo=railway&amp;logoColor=592A84&amp;label=&amp;message=Railway&amp;color=101E2E" /></p>
 
-**A few things you'll find here**
+## GitHub activity
 
-- Experiments with data and machine learning.
-- Projects that connect models to usable interfaces.
-- Web applications built around practical workflows.
-
-<br clear="both" />
-
-## 🛠️ Tech stack
-
-<h3 align="center">💻 Full Stack Development</h3>
-<p align="center"><img alt="React" src="https://img.shields.io/static/v1?style=for-the-badge&amp;logo=react&amp;logoColor=white&amp;label=&amp;message=React&amp;color=20232A" />
-<img alt="TypeScript" src="https://img.shields.io/static/v1?style=for-the-badge&amp;logo=typescript&amp;logoColor=white&amp;label=&amp;message=TypeScript&amp;color=007ACC" />
-<img alt="Node.js" src="https://img.shields.io/static/v1?style=for-the-badge&amp;logo=nodedotjs&amp;logoColor=white&amp;label=&amp;message=Node.js&amp;color=339933" />
-<img alt="Express.js" src="https://img.shields.io/static/v1?style=for-the-badge&amp;logo=express&amp;logoColor=white&amp;label=&amp;message=Express.js&amp;color=000000" />
-<img alt="PostgreSQL" src="https://img.shields.io/static/v1?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white&amp;label=&amp;message=PostgreSQL&amp;color=316192" /></p>
-<h3 align="center">🧠 Machine Learning &amp; Data</h3>
-<p align="center"><img alt="Python" src="https://img.shields.io/static/v1?style=for-the-badge&amp;logo=python&amp;logoColor=white&amp;label=&amp;message=Python&amp;color=3776AB" />
-<img alt="scikit-learn" src="https://img.shields.io/static/v1?style=for-the-badge&amp;logo=scikitlearn&amp;logoColor=white&amp;label=&amp;message=scikit-learn&amp;color=F7931E" />
-<img alt="Pandas" src="https://img.shields.io/static/v1?style=for-the-badge&amp;logo=pandas&amp;logoColor=white&amp;label=&amp;message=Pandas&amp;color=150458" />
-<img alt="NumPy" src="https://img.shields.io/static/v1?style=for-the-badge&amp;logo=numpy&amp;logoColor=white&amp;label=&amp;message=NumPy&amp;color=4D77CF" />
-<img alt="Streamlit" src="https://img.shields.io/static/v1?style=for-the-badge&amp;logo=streamlit&amp;logoColor=white&amp;label=&amp;message=Streamlit&amp;color=FF4B4B" />
-<img alt="Jupyter" src="https://img.shields.io/static/v1?style=for-the-badge&amp;logo=jupyter&amp;logoColor=white&amp;label=&amp;message=Jupyter&amp;color=F37626" /></p>
-<h3 align="center">⚙️ Project Tools &amp; Infrastructure</h3>
-<p align="center"><img alt="Docker" src="https://img.shields.io/static/v1?style=for-the-badge&amp;logo=docker&amp;logoColor=white&amp;label=&amp;message=Docker&amp;color=2496ED" />
-<img alt="Vite" src="https://img.shields.io/static/v1?style=for-the-badge&amp;logo=vite&amp;logoColor=white&amp;label=&amp;message=Vite&amp;color=646CFF" />
-<img alt="Prisma" src="https://img.shields.io/static/v1?style=for-the-badge&amp;logo=prisma&amp;logoColor=white&amp;label=&amp;message=Prisma&amp;color=2D3748" />
-<img alt="Vercel" src="https://img.shields.io/static/v1?style=for-the-badge&amp;logo=vercel&amp;logoColor=white&amp;label=&amp;message=Vercel&amp;color=000000" />
-<img alt="Railway" src="https://img.shields.io/static/v1?style=for-the-badge&amp;logo=railway&amp;logoColor=white&amp;label=&amp;message=Railway&amp;color=592A84" /></p>
-
-## 🐍 Watch my contributions get eaten
+<img src="assets/dashboard.svg?v=a7bd65eb0966" width="100%" alt="GitHub activity for Mann-Raval including streaks, contributions and languages" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/github-snake-dark.svg" />
-  <img alt="Animated snake eating Mann-Raval's GitHub contribution graph" src="assets/github-snake.svg" width="100%" />
+  <img alt="Snake moving across Mann-Raval's contribution calendar" src="assets/github-snake.svg" width="100%" />
 </picture>
-
-## 📊 GitHub statistics
-
-<a href="https://github.com/Mann-Raval"><img src="assets/dashboard.svg?v=a21b41be2f85" width="100%" alt="Mann Raval's GitHub statistics, languages by code size, contribution streaks, monthly activity, languages by repository, and contribution days" /></a>
-
-<p align="center"><a href="https://github.com/Mann-Raval?tab=repositories">Explore my projects →</a></p>
-
-## 🤝 Let's connect
-
-Explore my projects, follow along on GitHub, or find my data science work on Kaggle.
-
-<a href="https://www.kaggle.com/mann14">Kaggle</a> &nbsp; / &nbsp; <a href="https://github.com/Mann-Raval">GitHub</a>
-
