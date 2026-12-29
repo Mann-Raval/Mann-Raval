@@ -2,73 +2,73 @@
 <title id="title">GitHub activity dashboard</title>
 <desc id="desc">Public repository statistics, languages by code size, contribution streaks, monthly contributions and languages by repository count. Streaks and activity cover the displayed calendar period.</desc>
 <style>text{font-family:Segoe UI,Arial,sans-serif}</style>
-<rect x="1" y="1" width="958" height="202" rx="6" fill="#0b1726" stroke="#30363d"/>
-<text x="32" y="38" fill="#75f4d5" font-size="15" text-anchor="start" font-weight="600">CONTRIBUTIONS</text>
-<text x="32" y="108" fill="#f5faff" font-size="57" text-anchor="start" font-weight="700">222</text>
-<text x="32" y="146" fill="#c9d1d9" font-size="15" text-anchor="start" font-weight="400">2025-12-28   /   2026-12-29</text>
-<text x="32" y="177" fill="#c9d1d9" font-size="14" text-anchor="start" font-weight="400">12 public repos    ·    2 followers    ·    0 stars</text>
-<path d="M414 35V169 M708 35V169" stroke="#284050"/>
+<rect x="1" y="1" width="958" height="202" rx="16" fill="#352a40" stroke="#59475d"/>
+<text x="32" y="38" fill="#e5cdee" font-size="15" text-anchor="start" font-weight="600">CONTRIBUTIONS</text>
+<text x="32" y="108" fill="#fff4df" font-size="57" text-anchor="start" font-weight="700">222</text>
+<text x="32" y="146" fill="#e9decd" font-size="15" text-anchor="start" font-weight="400">2025-12-28   /   2026-12-29</text>
+<text x="32" y="177" fill="#e9decd" font-size="14" text-anchor="start" font-weight="400">12 public repos    ·    2 followers    ·    0 stars</text>
+<path d="M414 35V169 M708 35V169" stroke="#705b71"/>
 <g transform="translate(80 -215)">
-<circle cx="480" cy="302" r="44" fill="none" stroke="#ff9800" stroke-width="5"/>
-<rect x="464" y="242" width="32" height="27" fill="#0b1726"/>
-<path d="M480 242 C484 249 479 251 483 255 C486 253 487 250 487 248 C494 255 491 266 481 267 C470 268 467 257 474 250 C473 255 476 257 478 254 C481 250 478 247 480 242 Z" fill="none" stroke="#ff9800" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="480" y="314" fill="#f0f6fc" font-size="34" text-anchor="middle" font-weight="700">13</text>
-<text x="480" y="383" fill="#ffac52" font-size="17" text-anchor="middle" font-weight="600">Current streak · days</text>
+<circle cx="480" cy="302" r="44" fill="none" stroke="#e9a571" stroke-width="5"/>
+<rect x="464" y="242" width="32" height="27" fill="#352a40"/>
+<path d="M480 242 C484 249 479 251 483 255 C486 253 487 250 487 248 C494 255 491 266 481 267 C470 268 467 257 474 250 C473 255 476 257 478 254 C481 250 478 247 480 242 Z" fill="none" stroke="#e9a571" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="480" y="314" fill="#fff4df" font-size="34" text-anchor="middle" font-weight="700">13</text>
+<text x="480" y="383" fill="#f1ba86" font-size="17" text-anchor="middle" font-weight="600">Current streak · days</text>
 </g>
-<text x="833" y="108" fill="#75f4d5" font-size="49" text-anchor="middle" font-weight="700">13</text>
-<text x="833" y="168" fill="#b0cede" font-size="17" text-anchor="middle" font-weight="400">Best in period · days</text>
-<rect x="485" y="217" width="474" height="206" rx="6" fill="#0b1726" stroke="#30363d"/>
+<text x="833" y="108" fill="#cbd39b" font-size="49" text-anchor="middle" font-weight="700">13</text>
+<text x="833" y="168" fill="#e5dbca" font-size="17" text-anchor="middle" font-weight="400">Best in period · days</text>
+<rect x="485" y="217" width="474" height="206" rx="16" fill="#f8efdd" stroke="#ddcfb7"/>
 <g transform="translate(0 216)">
-<text x="509" y="33" fill="#75f4d5" font-size="21" text-anchor="start" font-weight="600">Languages by code size</text>
-<rect x="509.00" y="55" width="244.08" height="9" fill="#e87509"/>
-<circle cx="513" cy="86" r="4" fill="#e87509"/>
-<text x="524" y="91" fill="#c9d1d9" font-size="12" text-anchor="start" font-weight="400">Jupyter Notebook 57.3%</text>
-<rect x="753.08" y="55" width="99.35" height="9" fill="#3178c6"/>
-<circle cx="732" cy="86" r="4" fill="#3178c6"/>
-<text x="743" y="91" fill="#c9d1d9" font-size="12" text-anchor="start" font-weight="400">TypeScript 23.3%</text>
-<rect x="852.43" y="55" width="39.74" height="9" fill="#f6d65e"/>
-<circle cx="513" cy="116" r="4" fill="#f6d65e"/>
-<text x="524" y="121" fill="#c9d1d9" font-size="12" text-anchor="start" font-weight="400">JavaScript 9.3%</text>
-<rect x="892.17" y="55" width="35.43" height="9" fill="#53caa4"/>
-<circle cx="732" cy="116" r="4" fill="#53caa4"/>
-<text x="743" y="121" fill="#c9d1d9" font-size="12" text-anchor="start" font-weight="400">Python 8.3%</text>
-<rect x="927.60" y="55" width="6.35" height="9" fill="#82c760"/>
-<circle cx="513" cy="146" r="4" fill="#82c760"/>
-<text x="524" y="151" fill="#c9d1d9" font-size="12" text-anchor="start" font-weight="400">CSS 1.5%</text>
-<rect x="933.95" y="55" width="1.05" height="9" fill="#a98ade"/>
-<circle cx="732" cy="146" r="4" fill="#a98ade"/>
-<text x="743" y="151" fill="#c9d1d9" font-size="12" text-anchor="start" font-weight="400">Other 0.2%</text>
-<text x="509" y="189" fill="#7d93a5" font-size="12" text-anchor="start" font-weight="400">GitHub Linguist · original public repos</text>
+<text x="509" y="33" fill="#47364e" font-size="21" text-anchor="start" font-weight="600">Languages by code size</text>
+<rect x="509.00" y="55" width="244.08" height="9" fill="#876b97"/>
+<circle cx="513" cy="86" r="4" fill="#876b97"/>
+<text x="524" y="91" fill="#423640" font-size="14" text-anchor="start" font-weight="400">Jupyter Notebook 57.3%</text>
+<rect x="753.08" y="55" width="99.35" height="9" fill="#b87552"/>
+<circle cx="732" cy="86" r="4" fill="#b87552"/>
+<text x="743" y="91" fill="#423640" font-size="14" text-anchor="start" font-weight="400">TypeScript 23.3%</text>
+<rect x="852.43" y="55" width="39.74" height="9" fill="#c79d48"/>
+<circle cx="513" cy="116" r="4" fill="#c79d48"/>
+<text x="524" y="121" fill="#423640" font-size="14" text-anchor="start" font-weight="400">JavaScript 9.3%</text>
+<rect x="892.17" y="55" width="35.43" height="9" fill="#788046"/>
+<circle cx="732" cy="116" r="4" fill="#788046"/>
+<text x="743" y="121" fill="#423640" font-size="14" text-anchor="start" font-weight="400">Python 8.3%</text>
+<rect x="927.60" y="55" width="6.35" height="9" fill="#5e7772"/>
+<circle cx="513" cy="146" r="4" fill="#5e7772"/>
+<text x="524" y="151" fill="#423640" font-size="14" text-anchor="start" font-weight="400">CSS 1.5%</text>
+<rect x="933.95" y="55" width="1.05" height="9" fill="#59475d"/>
+<circle cx="732" cy="146" r="4" fill="#59475d"/>
+<text x="743" y="151" fill="#423640" font-size="14" text-anchor="start" font-weight="400">Other 0.2%</text>
+<text x="509" y="189" fill="#675448" font-size="13" text-anchor="start" font-weight="400">GitHub Linguist · original public repos</text>
 </g>
-<rect x="1" y="217" width="474" height="206" rx="6" fill="#0b1726" stroke="#30363d"/>
+<rect x="1" y="217" width="474" height="206" rx="16" fill="#f8efdd" stroke="#ddcfb7"/>
 <g transform="translate(0 -473)">
-<text x="25" y="724" fill="#75f4d5" font-size="21" text-anchor="start" font-weight="600">Languages by repository</text>
-<circle cx="365" cy="805" r="49" pathLength="100" fill="none" stroke="#e87509" stroke-width="23" stroke-dasharray="33.3333 66.6667" stroke-dashoffset="0.0000" transform="rotate(-90 365 805)"/>
-<rect x="25" y="746" width="10" height="10" fill="#e87509"/>
-<text x="43" y="756" fill="#c9d1d9" font-size="13" text-anchor="start" font-weight="400">Jupyter Notebook · 4</text>
-<circle cx="365" cy="805" r="49" pathLength="100" fill="none" stroke="#53caa4" stroke-width="23" stroke-dasharray="33.3333 66.6667" stroke-dashoffset="-33.3333" transform="rotate(-90 365 805)"/>
-<rect x="25" y="766" width="10" height="10" fill="#53caa4"/>
-<text x="43" y="776" fill="#c9d1d9" font-size="13" text-anchor="start" font-weight="400">Python · 4</text>
-<circle cx="365" cy="805" r="49" pathLength="100" fill="none" stroke="#f6d65e" stroke-width="23" stroke-dasharray="16.6667 83.3333" stroke-dashoffset="-66.6667" transform="rotate(-90 365 805)"/>
-<rect x="25" y="786" width="10" height="10" fill="#f6d65e"/>
-<text x="43" y="796" fill="#c9d1d9" font-size="13" text-anchor="start" font-weight="400">JavaScript · 2</text>
-<circle cx="365" cy="805" r="49" pathLength="100" fill="none" stroke="#3178c6" stroke-width="23" stroke-dasharray="16.6667 83.3333" stroke-dashoffset="-83.3333" transform="rotate(-90 365 805)"/>
-<rect x="25" y="806" width="10" height="10" fill="#3178c6"/>
-<text x="43" y="816" fill="#c9d1d9" font-size="13" text-anchor="start" font-weight="400">TypeScript · 2</text>
+<text x="25" y="724" fill="#47364e" font-size="21" text-anchor="start" font-weight="600">Languages by repository</text>
+<circle cx="365" cy="805" r="49" pathLength="100" fill="none" stroke="#876b97" stroke-width="23" stroke-dasharray="33.3333 66.6667" stroke-dashoffset="0.0000" transform="rotate(-90 365 805)"/>
+<rect x="25" y="746" width="10" height="10" fill="#876b97"/>
+<text x="43" y="756" fill="#423640" font-size="15" text-anchor="start" font-weight="400">Jupyter Notebook · 4</text>
+<circle cx="365" cy="805" r="49" pathLength="100" fill="none" stroke="#788046" stroke-width="23" stroke-dasharray="33.3333 66.6667" stroke-dashoffset="-33.3333" transform="rotate(-90 365 805)"/>
+<rect x="25" y="766" width="10" height="10" fill="#788046"/>
+<text x="43" y="776" fill="#423640" font-size="15" text-anchor="start" font-weight="400">Python · 4</text>
+<circle cx="365" cy="805" r="49" pathLength="100" fill="none" stroke="#c79d48" stroke-width="23" stroke-dasharray="16.6667 83.3333" stroke-dashoffset="-66.6667" transform="rotate(-90 365 805)"/>
+<rect x="25" y="786" width="10" height="10" fill="#c79d48"/>
+<text x="43" y="796" fill="#423640" font-size="15" text-anchor="start" font-weight="400">JavaScript · 2</text>
+<circle cx="365" cy="805" r="49" pathLength="100" fill="none" stroke="#b87552" stroke-width="23" stroke-dasharray="16.6667 83.3333" stroke-dashoffset="-83.3333" transform="rotate(-90 365 805)"/>
+<rect x="25" y="806" width="10" height="10" fill="#b87552"/>
+<text x="43" y="816" fill="#423640" font-size="15" text-anchor="start" font-weight="400">TypeScript · 2</text>
 </g>
-<rect x="1" y="437" width="958" height="214" rx="6" fill="#0b1726" stroke="#30363d"/>
-<text x="25" y="473" fill="#75f4d5" font-size="21" text-anchor="start" font-weight="600">Monthly contributions</text>
-<path d="M40 607H910" stroke="#202b35"/>
-<text x="918" y="611" fill="#7d93a5" font-size="10" text-anchor="start" font-weight="400">0</text>
-<path d="M40 544.5H910" stroke="#202b35"/>
-<text x="918" y="548.5" fill="#7d93a5" font-size="10" text-anchor="start" font-weight="400">56</text>
-<path d="M40 482H910" stroke="#202b35"/>
-<text x="918" y="486" fill="#7d93a5" font-size="10" text-anchor="start" font-weight="400">111</text>
-<polygon points="40,607 40.00,607.00 112.50,607.00 185.00,602.50 257.50,600.24 330.00,602.50 402.50,607.00 475.00,603.62 547.50,607.00 620.00,604.75 692.50,563.08 765.00,547.32 837.50,607.00 910.00,482.00 910.00,607" fill="#28c4ab" fill-opacity="0.75"/>
-<polyline points="40.00,607.00 112.50,607.00 185.00,602.50 257.50,600.24 330.00,602.50 402.50,607.00 475.00,603.62 547.50,607.00 620.00,604.75 692.50,563.08 765.00,547.32 837.50,607.00 910.00,482.00" fill="none" stroke="#75f4d5" stroke-width="2"/>
-<text x="40.0" y="632" fill="#7d93a5" font-size="11" text-anchor="middle" font-weight="400">25-12</text>
-<text x="257.5" y="632" fill="#7d93a5" font-size="11" text-anchor="middle" font-weight="400">26-03</text>
-<text x="475.0" y="632" fill="#7d93a5" font-size="11" text-anchor="middle" font-weight="400">26-06</text>
-<text x="692.5" y="632" fill="#7d93a5" font-size="11" text-anchor="middle" font-weight="400">26-09</text>
-<text x="910.0" y="632" fill="#7d93a5" font-size="11" text-anchor="middle" font-weight="400">26-12</text>
+<rect x="1" y="437" width="958" height="214" rx="16" fill="#40332e" stroke="#59453b"/>
+<text x="25" y="473" fill="#fff4df" font-size="21" text-anchor="start" font-weight="600">Monthly contributions</text>
+<path d="M40 607H910" stroke="#65564c"/>
+<text x="918" y="611" fill="#e9decd" font-size="12" text-anchor="start" font-weight="400">0</text>
+<path d="M40 544.5H910" stroke="#65564c"/>
+<text x="918" y="548.5" fill="#e9decd" font-size="12" text-anchor="start" font-weight="400">56</text>
+<path d="M40 482H910" stroke="#65564c"/>
+<text x="918" y="486" fill="#e9decd" font-size="12" text-anchor="start" font-weight="400">111</text>
+<polygon points="40,607 40.00,607.00 112.50,607.00 185.00,602.50 257.50,600.24 330.00,602.50 402.50,607.00 475.00,603.62 547.50,607.00 620.00,604.75 692.50,563.08 765.00,547.32 837.50,607.00 910.00,482.00 910.00,607" fill="#bbc180" fill-opacity="0.78"/>
+<polyline points="40.00,607.00 112.50,607.00 185.00,602.50 257.50,600.24 330.00,602.50 402.50,607.00 475.00,603.62 547.50,607.00 620.00,604.75 692.50,563.08 765.00,547.32 837.50,607.00 910.00,482.00" fill="none" stroke="#d5db9b" stroke-width="2"/>
+<text x="40.0" y="632" fill="#e9decd" font-size="13" text-anchor="middle" font-weight="400">25-12</text>
+<text x="257.5" y="632" fill="#e9decd" font-size="13" text-anchor="middle" font-weight="400">26-03</text>
+<text x="475.0" y="632" fill="#e9decd" font-size="13" text-anchor="middle" font-weight="400">26-06</text>
+<text x="692.5" y="632" fill="#e9decd" font-size="13" text-anchor="middle" font-weight="400">26-09</text>
+<text x="910.0" y="632" fill="#e9decd" font-size="13" text-anchor="middle" font-weight="400">26-12</text>
 </svg>

@@ -26,8 +26,8 @@ def typing_roles(roles):
         styles.append(f'.role-{i}, .role-{i} .role-mask, .role-{i} .role-travel {{animation-delay:{i*5-2.1}s}}')
         groups.append(f'''<g class="role-line role-{i}" style="--extent:{width:.2f}px;--letters:{max(len(role),1)}">
           <defs><clipPath id="role-clip-{i}"><rect class="role-mask" x="435" y="39" width="{width:.2f}" height="35"/></clipPath></defs>
-          <text x="435" y="65" fill="#75f4d5" font-size="{size:.2f}" textLength="{width:.2f}" lengthAdjust="spacingAndGlyphs" clip-path="url(#role-clip-{i})">{html.escape(role)}</text>
-          <g class="role-travel"><rect class="caret" x="438" y="45" width="10" height="24" fill="#52efc6"/></g>
+          <text x="435" y="65" fill="#e0c8ed" font-size="{size:.2f}" textLength="{width:.2f}" lengthAdjust="spacingAndGlyphs" clip-path="url(#role-clip-{i})">{html.escape(role)}</text>
+          <g class="role-travel"><rect class="caret" x="438" y="45" width="10" height="24" fill="#c4c993"/></g>
         </g>''')
     styles.append('''@media(prefers-reduced-motion:reduce){
       .role-line,.role-mask,.role-travel{animation:none!important}
@@ -36,7 +36,7 @@ def typing_roles(roles):
       .role-travel{transform:translateX(var(--extent))}
     }''')
     return ('<style>' + ''.join(styles) + '</style>'
-            + '<text x="400" y="65" fill="#52efc6" font-size="23">&gt;</text>'
+            + '<text x="400" y="65" fill="#c4c993" font-size="23">&gt;</text>'
             + ''.join(groups))
 
 
@@ -48,9 +48,9 @@ def render(config, stats, assets):
     parts = ['''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 328" width="960" height="328" role="img">
     <defs>
       <radialGradient id="sky" cx="79%" cy="48%" r="76%">
-        <stop stop-color="#10463f"/><stop offset=".45" stop-color="#0c2331"/><stop offset="1" stop-color="#080f1c"/>
+        <stop stop-color="#674b51"/><stop offset=".45" stop-color="#46374f"/><stop offset="1" stop-color="#2e2537"/>
       </radialGradient>
-      <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#8ad8f5" opacity=".2"/></pattern>
+      <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#e8d9b8" opacity=".2"/></pattern>
       <clipPath id="frame"><rect width="960" height="328" rx="20"/></clipPath>
       <clipPath id="portrait"><rect class="reveal" x="30" y="154" width="288" height="272"/></clipPath>
       <clipPath id="disc"><circle cx="760" cy="164" r="136"/></clipPath>
@@ -66,18 +66,18 @@ def render(config, stats, assets):
     <g clip-path="url(#frame)">
     <rect width="960" height="328" fill="url(#sky)"/>
     <rect x="480" width="480" height="328" fill="url(#grid)"/>
-    <g fill="none" stroke="#68f5dd">
+    <g fill="none" stroke="#d6bc97">
       <circle cx="760" cy="164" r="195" opacity=".15"/>
       <circle cx="760" cy="164" r="154" opacity=".4" stroke-dasharray="1 6" stroke-width="3"/>
-      <circle cx="760" cy="164" r="137" opacity=".65" fill="#06121d"/>
+      <circle cx="760" cy="164" r="137" opacity=".65" fill="#241b29"/>
       <path d="M606 164a154 154 0 0 1 70-129M914 164a154 154 0 0 1-70 129" stroke-width="2"/>
     </g>
-    <g fill="#72fadc"><circle cx="606" cy="164" r="4"/><circle cx="914" cy="164" r="4"/><circle cx="55" cy="56" r="5"/></g>
-''', f'<text x="72" y="62" fill="#a9c3d7" font-size="17">@{handle}</text>',
-    f'<text x="46" y="152" style="font-family:Segoe UI,Arial,sans-serif" font-weight="700" font-size="{min(78,850/max(len(name),1))}" letter-spacing="-3" fill="#f5faff">{name}</text>',
+    <g fill="#c4c993"><circle cx="606" cy="164" r="4"/><circle cx="914" cy="164" r="4"/><circle cx="55" cy="56" r="5"/></g>
+''', f'<text x="72" y="62" fill="#e0d4c6" font-size="17">@{handle}</text>',
+    f'<text x="46" y="152" style="font-family:Georgia,serif" font-weight="700" font-size="{min(78,850/max(len(name),1))}" letter-spacing="-2" fill="#fff3d9">{name}</text>',
     '<g transform="translate(-350 141)">', typing_roles(config['roles']), '</g>',
-    '<path d="M51 244H519" stroke="#244055"/>',
-    f'<text x="51" y="282" fill="#a9c3d7" font-size="17">{html.escape(config["focus"])}</text>',
+    '<path d="M51 244H519" stroke="#796273"/>',
+    f'<text x="51" y="282" fill="#e0d4c6" font-size="17">{html.escape(config["focus"])}</text>',
     '<g clip-path="url(#disc)"><g transform="translate(572 -143) scale(1.08)">']
     tone_path = assets / 'portrait-tones.json'
     tones = json.loads(tone_path.read_text()) if tone_path.exists() else []
@@ -92,7 +92,7 @@ def render(config, stats, assets):
             if not segment.strip():
                 continue
             brightness = int(shade, 16) / 15
-            color = '#%02x%02x%02x' % (int(18+105*brightness), int(94+161*brightness), int(85+150*brightness))
+            color = '#%02x%02x%02x' % (int(106+149*brightness), int(74+165*brightness), int(88+117*brightness))
             parts.append(f'<text x="{30+indexes[0]*cell_width:.3f}" y="{158+i*line_height:.3f}" fill="{color}" textLength="{len(segment)*cell_width:.3f}" lengthAdjust="spacingAndGlyphs">{html.escape(segment)}</text>')
     parts.append('</g>')
     parts.append('</g></g></g></svg>')

@@ -17,7 +17,7 @@ from stats_dashboard import render_stats_dashboard
 ROOT = Path(__file__).resolve().parents[1]
 
 
-def text(x, y, value, size=16, color="#e6edf3", weight="400"):
+def text(x, y, value, size=16, color="#fff4df", weight="400"):
     return (f'<text x="{x}" y="{y}" fill="{color}" font-size="{size}" '
             f'font-weight="{weight}" font-family="Consolas,monospace">'
             f'{html.escape(str(value))}</text>')
@@ -27,7 +27,7 @@ def svg(body, height, title):
     return (f'<svg xmlns="http://www.w3.org/2000/svg" width="960" height="{height}" '
             f'viewBox="0 0 960 {height}" role="img" aria-label="{html.escape(title, quote=True)}">'
             f'<title>{html.escape(title)}</title>'
-            f'<rect width="960" height="{height}" rx="4" fill="#080b0d"/>' + body + '</svg>\n')
+            f'<rect width="960" height="{height}" rx="4" fill="#352a40"/>' + body + '</svg>\n')
 
 
 def api(path):
@@ -77,35 +77,37 @@ def build(config, stats):
     header = (assets / 'terminal.svg').read_bytes()
     (assets / 'header.svg').write_bytes(header)
     header_version = hashlib.sha256(header).hexdigest()[:12]
-    body = text(32, 42, "GITHUB / PUBLIC SNAPSHOT", 14, "#67e8f9", "600")
+    body = text(32, 42, "GITHUB / PUBLIC SNAPSHOT", 14, "#e5cdee", "600")
     if stats:
         for x, label, value in [(32, "Public repositories", stats["repos"]), (352, "Stars on original repos", stats["stars"]), (672, "Followers", stats["followers"])]:
-            body += text(x, 104, value, 42, weight="700") + text(x, 136, label, 16, "#9aafc7")
+            body += text(x, 104, value, 42, weight="700") + text(x, 136, label, 16, "#e9decd")
         languages = sorted(stats["languages"].items(), key=lambda pair: (-pair[1], pair[0]))
-        body += text(32, 187, "Primary repo languages: " + " · ".join(f"{k} ({v})" for k, v in languages[:4]), 14, "#b9c9dc")
-        body += text(32, 220, f"Updated {stats['updated']} UTC · Public data · Forks excluded from stars and languages", 12, "#8ca5bf")
+        body += text(32, 187, "Primary repo languages: " + " · ".join(f"{k} ({v})" for k, v in languages[:4]), 14, "#e0d4c6")
+        body += text(32, 220, f"Updated {stats['updated']} UTC · Public data · Forks excluded from stars and languages", 12, "#d5cabc")
     else:
         body += text(32, 108, "Your next chapter starts with a commit.", 28, weight="600")
-        body += text(32, 157, "Run the profile workflow to load your public GitHub stats.", 17, "#9aafc7")
+        body += text(32, 157, "Run the profile workflow to load your public GitHub stats.", 17, "#e9decd")
     (assets / "stats.svg").write_text(svg(body, 250, "Public GitHub statistics"), encoding="utf-8")
     activity = (stats or {}).get('contributions')
-    streak = text(32, 40, 'CONTRIBUTION STREAK / GITHUB CALENDAR', 15, '#b5f327')
+    streak = text(32, 40, 'CONTRIBUTION STREAK / GITHUB CALENDAR', 15, '#cbd39b')
     if activity:
         for x, label, value in [(32, 'Contributions in period', activity['total']),
                                 (352, 'Current streak / days', activity['current']),
                                 (672, 'Longest in period / days', activity['longest'])]:
-            streak += text(x, 104, value, 42, '#67e8f9', '700') + text(x, 141, label, 15, '#9aafc7')
-        streak += text(32, 192, f"Calendar period: {activity['start']} to {activity['end']}", 13, '#9aafc7')
-        streak += text(32, 219, 'Includes GitHub contributions, not only commits. Today may still be in progress.', 12, '#8ca5bf')
+            streak += text(x, 104, value, 42, '#e5cdee', '700') + text(x, 141, label, 15, '#e9decd')
+        streak += text(32, 192, f"Calendar period: {activity['start']} to {activity['end']}", 13, '#e9decd')
+        streak += text(32, 219, 'Includes GitHub contributions, not only commits. Today may still be in progress.', 12, '#d5cabc')
     else:
         streak += text(32, 110, 'Run the refresh workflow to load your contribution streak.', 17)
     (assets / 'streak.svg').write_text(svg(streak, 250, 'GitHub contribution streak'), encoding='utf-8')
     esc = html.escape
     badges = []
-    for group in config["stack_groups"]:
+    badge_colors = ('594565', '565C38', '704B3B')
+    for index, group in enumerate(config["stack_groups"]):
         images = []
-        for label, logo, color in group["items"]:
-            query = urlencode({"style": "for-the-badge", "logo": logo, "logoColor": {"000000": "FFFFFF", "20232A": "61DAFB", "150458": "B7AEFF", "2D3748": "87EADB"}.get(color, color), "label": "", "message": label, "color": "101E2E"})
+        for label, logo, _ in group["items"]:
+            query = urlencode({"style": "for-the-badge", "logo": logo, "logoColor": "FFF1D9",
+                               "label": "", "message": label, "color": badge_colors[index % len(badge_colors)]})
             images.append(f'<img alt="{esc(label)}" src="https://img.shields.io/static/v1?{esc(query, quote=True)}" />')
         badges.append(f'<h3 align="center">{esc(group["name"])}</h3>\n<p align="center">' + '\n'.join(images) + '</p>')
     links = " &nbsp; / &nbsp; ".join(f'<a href="{esc(url, quote=True)}">{esc(label)}</a>' for label, url in config["links"].items())

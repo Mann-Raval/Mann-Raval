@@ -46,8 +46,8 @@ jobs:
         with:
           github_user_name: ${{ steps.profile.outputs.username }}
           outputs: |
-            assets/github-snake.svg?color_snake=purple
-            assets/github-snake-dark.svg?palette=github-dark&color_snake=#b5f327
+            assets/github-snake.svg?color_snake=#664976&color_dots=#f1ebdf,#d6d9b5,#afb57f,#818a52,#525b31
+            assets/github-snake-dark.svg?palette=github-dark&color_snake=#e1bfee&color_dots=#302a36,#51553a,#797e4e,#a8af70,#d6db9c
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Commit updated profile
