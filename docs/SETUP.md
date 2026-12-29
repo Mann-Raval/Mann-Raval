@@ -25,7 +25,7 @@ For offline edits, run `python scripts/build_profile.py`. It reuses the saved st
 
 ## Design and data
 
-- `assets/header.svg` is the complete animated header shown in the README; `assets/terminal.svg` is an identical compatibility copy. The README includes a content version in the image URL so header changes get a fresh cache entry. Both contain the portrait and profile details, not just the name banner.
+- The README uses `assets/pixel-header.svg`. The generator keeps `assets/header.svg` as an identical compatibility copy.
 
 - Edit `roles` in `profile.json` to change the header's rotating titles. Each title types in, pauses, and deletes over five seconds, with a cursor that follows the text. Reduced-motion viewers see the first title without animation. Rebuild with `python scripts/build_profile.py` after editing.
 

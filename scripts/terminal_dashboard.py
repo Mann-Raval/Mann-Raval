@@ -105,4 +105,4 @@ def render(config, stats, assets):
             parts.append(f'<text x="{30+indexes[0]*cell_width:.3f}" y="{158+i*line_height:.3f}" fill="{color}" textLength="{len(segment)*cell_width:.3f}" lengthAdjust="spacingAndGlyphs">{html.escape(segment)}</text>')
     parts.append('</g>')
     parts.append('</g></g></g></svg>')
-    (assets / 'terminal.svg').write_text('\n'.join(parts), encoding='utf-8')
+    (assets / 'pixel-header.svg').write_text('\n'.join(parts), encoding='utf-8')

@@ -1,6 +1,6 @@
 <!-- Generated from profile.json by scripts/build_profile.py. Edit the config, then rebuild. -->
 <p align="center">
-  <img src="assets/header.svg?v=89c0912c5fcd" width="100%" alt="Mann Raval — AIML Developer / Full Stack Developer / Backend Enthusiast" />
+  <img src="assets/pixel-header.svg" width="100%" alt="Mann Raval — AIML Developer / Full Stack Developer / Backend Enthusiast" />
 </p>
 
 <p align="center"><strong><a href="https://mann-raval-portfolio.vercel.app/">Portfolio</a> &nbsp; / &nbsp; <a href="https://www.linkedin.com/in/mannraval">LinkedIn</a> &nbsp; / &nbsp; <a href="https://www.kaggle.com/mann14">Kaggle</a> &nbsp; / &nbsp; <a href="https://github.com/Mann-Raval?tab=repositories">Repositories ↗</a></strong></p>
@@ -32,7 +32,7 @@ I build tools that help people work with documents. [Plumbline](https://github.c
 
 ## GitHub activity
 
-<img src="assets/dashboard.svg?v=697deb016d3f" width="100%" alt="GitHub activity for Mann-Raval including streaks, contributions and languages" />
+<img src="assets/dashboard.svg?v=5638c1a42cad" width="100%" alt="GitHub activity for Mann-Raval including streaks, contributions and languages" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/github-snake-dark.svg" />
