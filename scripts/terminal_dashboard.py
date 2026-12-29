@@ -1,5 +1,4 @@
 """Code-native SVG terminal animation; the portrait is a grid of text glyphs."""
-import base64
 import html
 import json
 from itertools import groupby
@@ -46,12 +45,7 @@ def render(config, stats, assets):
     name = html.escape(config['name'])
     handle = html.escape(config['username'])
     photo = config.get('photo')
-    if photo and photo.lower().endswith('.png'):
-        avatar = base64.b64encode((assets.parent / photo).read_bytes()).decode('ascii')
-        use_png = True
-    else:
-        use_png = False
-    lines = (assets / 'portrait.txt').read_text().splitlines() if photo and not use_png else []
+    lines = (assets / 'portrait.txt').read_text().splitlines() if photo else []
     parts = ['''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 328" width="960" height="328" role="img">
     <defs>
       <radialGradient id="sky" cx="79%" cy="48%" r="76%">
@@ -66,8 +60,8 @@ def render(config, stats, assets):
       text{font-family:Consolas,monospace}
       .caret{animation:blink 1s steps(2,start) infinite}
       @keyframes blink{to{opacity:0}}
-      .reveal{animation:scan 12s steps(112) infinite}
-      @keyframes scan{0%,72%,100%{height:272px}73%{height:0}}
+      .reveal{animation:scan 8s steps(112,end) infinite}
+      @keyframes scan{0%{height:0}50%,100%{height:272px}}
       @media(prefers-reduced-motion:reduce){.caret,.reveal{animation:none}}
     </style>
     <g clip-path="url(#frame)">
@@ -86,15 +80,13 @@ def render(config, stats, assets):
     '<path d="M51 244H519" stroke="#796273"/>',
     f'<text x="51" y="282" fill="#e0d4c6" font-size="17">{html.escape(config["focus"])}</text>',
     '<g clip-path="url(#disc)"><g transform="translate(572 -143) scale(1.08)">']
-    if use_png:
-        parts.append(f'<g clip-path="url(#portrait)"><rect x="30" y="154" width="288" height="272" fill="#e7d7c1"/><image x="32" y="130" width="280" height="350" href="data:image/png;base64,{avatar}"/></g>')
     tone_path = assets / 'portrait-tones.json'
     tones = json.loads(tone_path.read_text()) if tone_path.exists() else []
-    cell_width = 286 / max((len(line) for line in lines), default=144)
+    cell_width = 286 / 144
     line_height = 264 / max(len(lines), 1)
     parts.append(f'<g clip-path="url(#portrait)" font-size="{cell_width/0.6:.3f}" xml:space="preserve">')
     for i, line in enumerate(lines):
-        shades = tones[i] if i < len(tones) and len(tones[i]) == len(line) else 'f' * len(line)
+        shades = tones[i][:len(line)] if i < len(tones) else 'f' * len(line)
         for shade, run in groupby(enumerate(shades), key=lambda item: item[1]):
             indexes = [index for index, _ in run]
             segment = line[indexes[0]:indexes[-1]+1]
@@ -105,4 +97,4 @@ def render(config, stats, assets):
             parts.append(f'<text x="{30+indexes[0]*cell_width:.3f}" y="{158+i*line_height:.3f}" fill="{color}" textLength="{len(segment)*cell_width:.3f}" lengthAdjust="spacingAndGlyphs">{html.escape(segment)}</text>')
     parts.append('</g>')
     parts.append('</g></g></g></svg>')
-    (assets / 'pixel-header.svg').write_text('\n'.join(parts), encoding='utf-8')
+    (assets / 'ascii-avatar.svg').write_text('\n'.join(parts), encoding='utf-8')

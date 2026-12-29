@@ -74,7 +74,7 @@ def build(config, stats):
     render_stats_dashboard(config, stats, assets)
     dashboard_version = hashlib.sha256((assets / 'dashboard.svg').read_bytes()).hexdigest()[:12]
     # One complete header; keep header.svg as a compatibility alias.
-    header = (assets / 'pixel-header.svg').read_bytes()
+    header = (assets / 'ascii-avatar.svg').read_bytes()
     (assets / 'header.svg').write_bytes(header)
     body = text(32, 42, "GITHUB / PUBLIC SNAPSHOT", 14, "#e5cdee", "600")
     if stats:
@@ -112,7 +112,7 @@ def build(config, stats):
     links = " &nbsp; / &nbsp; ".join(f'<a href="{esc(url, quote=True)}">{esc(label)}</a>' for label, url in config["links"].items())
     readme = f'''<!-- Generated from profile.json by scripts/build_profile.py. Edit the config, then rebuild. -->
 <p align="center">
-  <img src="assets/pixel-header.svg" width="100%" alt="{esc(config['name'])} — {esc(' / '.join(config['roles']))}" />
+  <img src="assets/ascii-avatar.svg" width="100%" alt="{esc(config['name'])} — {esc(' / '.join(config['roles']))}" />
 </p>
 
 <p align="center"><strong>{links} &nbsp; / &nbsp; <a href="{base}?tab=repositories">Repositories ↗</a></strong></p>

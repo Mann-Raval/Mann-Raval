@@ -15,7 +15,7 @@ with Image.open(source) as image:
     # Dense sampling and separate brightness prevent every glyph becoming the
     # same neon stripe. Keep the original photo untouched; output text only.
     columns, rows = 144, 112
-    pixels = image.convert('RGB').resize((columns, rows), Image.Resampling.LANCZOS)
+    pixels = image.convert('RGBA').resize((columns, rows), Image.Resampling.LANCZOS)
     luminance = ImageOps.autocontrast(pixels.convert('L'))
     background = config.get('portrait_background')
     ramp = '.:;=+*#%@'
@@ -25,14 +25,14 @@ with Image.open(source) as image:
         for x in range(columns):
             rgb = pixels.getpixel((x, y))
             distance = sum((rgb[i]-background[i])**2 for i in range(3))**.5 if background else 999
-            if distance < 38:
+            if rgb[3] < 128 or distance < 38:
                 chars.append(' ')
                 shades.append('0')
                 continue
             value = (luminance.getpixel((x, y))/255)**.72
             chars.append(ramp[min(len(ramp)-1, int(value * len(ramp)))])
             shades.append(format(max(1, min(15, round(value*15))), 'x'))
-        lines.append(''.join(chars))
+        lines.append(''.join(chars).rstrip())
         tones.append(''.join(shades))
 (ROOT / 'assets/portrait.txt').write_text('\n'.join(lines) + '\n', encoding='utf-8')
 (ROOT / 'assets/portrait-tones.json').write_text(json.dumps(tones), encoding='utf-8')

@@ -1,6 +1,6 @@
 <!-- Generated from profile.json by scripts/build_profile.py. Edit the config, then rebuild. -->
 <p align="center">
-  <img src="assets/pixel-header.svg" width="100%" alt="Mann Raval — AIML Developer / Full Stack Developer / Backend Enthusiast" />
+  <img src="assets/ascii-avatar.svg" width="100%" alt="Mann Raval — AIML Developer / Full Stack Developer / Backend Enthusiast" />
 </p>
 
 <p align="center"><strong><a href="https://mann-raval-portfolio.vercel.app/">Portfolio</a> &nbsp; / &nbsp; <a href="https://www.linkedin.com/in/mannraval">LinkedIn</a> &nbsp; / &nbsp; <a href="https://www.kaggle.com/mann14">Kaggle</a> &nbsp; / &nbsp; <a href="https://github.com/Mann-Raval?tab=repositories">Repositories ↗</a></strong></p>
