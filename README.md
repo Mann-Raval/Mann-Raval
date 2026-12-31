@@ -32,7 +32,7 @@ I build tools that help people work with documents. [Plumbline](https://github.c
 
 ## GitHub activity
 
-<img src="assets/dashboard.svg?v=dd5f4034c3b1" width="100%" alt="GitHub activity for Mann-Raval including streaks, contributions and languages" />
+<img src="assets/dashboard.svg?v=7fe5a36f07a3" width="100%" alt="GitHub activity for Mann-Raval including streaks, contributions and languages" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/github-snake-dark.svg" />
